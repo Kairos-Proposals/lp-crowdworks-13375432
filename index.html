@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kairos Proposal | NEXT PARTNER様 美容系脱毛器LP ファーストビュー制作のご提案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --base:#FAF9F6;
+    --base-deep:#F1EEF7;
+    --ink:#221F35;
+    --ink-soft:#4A4560;
+    --lavender:#A78BC4;
+    --lavender-deep:#8468A8;
+    --lilac:#E3D9F0;
+    --mint:#A9D6C6;
+    --mint-deep:#7FBBA6;
+    --line:rgba(34,31,53,0.1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Zen Kaku Gothic New', 'Noto Sans JP', sans-serif;
+    color:var(--ink);
+    background:var(--base);
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{
+    font-family:'Shippori Mincho', serif;
+    font-weight:700;
+    letter-spacing:0.04em;
+  }
+  .eng{
+    font-family:'Cormorant Garamond', serif;
+    letter-spacing:0.15em;
+  }
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    background:
+      radial-gradient(circle at 20% 25%, rgba(167,139,196,0.55) 0%, rgba(167,139,196,0) 45%),
+      radial-gradient(circle at 82% 18%, rgba(169,214,198,0.45) 0%, rgba(169,214,198,0) 40%),
+      radial-gradient(circle at 70% 75%, rgba(227,217,240,0.3) 0%, rgba(227,217,240,0) 50%),
+      linear-gradient(160deg, #1C1930 0%, #221F35 55%, #2A2547 100%);
+    color:#F7F4FB;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:120px 24px 100px;
+    overflow:hidden;
+  }
+  .hero::before,
+  .hero::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(2px);
+    opacity:0.55;
+    animation:pulseGlow 7s ease-in-out infinite;
+  }
+  .hero::before{
+    width:280px;height:280px;
+    top:12%;
+    right:10%;
+    background:radial-gradient(circle, rgba(255,255,255,0.9) 0%, rgba(169,214,198,0.15) 60%, transparent 75%);
+  }
+  .hero::after{
+    width:180px;height:180px;
+    bottom:14%;
+    left:8%;
+    background:radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(167,139,196,0.1) 60%, transparent 75%);
+    animation-delay:2.4s;
+  }
+  @keyframes pulseGlow{
+    0%,100%{transform:scale(1);opacity:0.35;}
+    50%{transform:scale(1.15);opacity:0.65;}
+  }
+  .hero-inner{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:760px;
+  }
+  .badge{
+    display:inline-block;
+    font-size:12px;
+    letter-spacing:0.25em;
+    padding:8px 20px;
+    border:1px solid rgba(247,244,251,0.4);
+    border-radius:999px;
+    margin-bottom:36px;
+    color:#EDE7F5;
+    font-family:'Cormorant Garamond', serif;
+    text-transform:uppercase;
+  }
+  .hero h1{
+    font-size:clamp(32px, 5.2vw, 58px);
+    line-height:1.55;
+    margin-bottom:26px;
+    color:#FFFFFF;
+  }
+  .hero h1 span{
+    display:block;
+    font-size:0.55em;
+    color:var(--mint);
+    margin-top:14px;
+    letter-spacing:0.12em;
+  }
+  .hero p.lead{
+    font-size:15px;
+    color:#D9D3E8;
+    max-width:520px;
+    margin:0 auto 44px;
+    letter-spacing:0.03em;
+  }
+  .hero-note{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:13px;
+    color:#C9BFE0;
+    border-top:1px solid rgba(255,255,255,0.15);
+    padding-top:22px;
+  }
+  .dot{
+    width:6px;height:6px;border-radius:50%;
+    background:var(--mint);
+    display:inline-block;
+  }
+
+  /* ===== SECTION COMMON ===== */
+  section{
+    position:relative;
+    padding:110px 0;
+  }
+  .section-tag{
+    font-family:'Cormorant Garamond', serif;
+    font-size:14px;
+    letter-spacing:0.35em;
+    color:var(--lavender-deep);
+    text-transform:uppercase;
+    display:block;
+    margin-bottom:18px;
+    text-align:center;
+  }
+  .section-title{
+    font-size:clamp(24px,3.4vw,36px);
+    text-align:center;
+    margin-bottom:20px;
+    color:var(--ink);
+  }
+  .section-sub{
+    text-align:center;
+    max-width:600px;
+    margin:0 auto 70px;
+    color:var(--ink-soft);
+    font-size:15px;
+  }
+
+  /* wave divider */
+  .divider{
+    display:block;
+    width:100%;
+    height:90px;
+  }
+
+  /* ===== UNDERSTANDING ===== */
+  .understand{
+    background:var(--base-deep);
+  }
+  .understand-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:32px;
+    max-width:920px;
+    margin:0 auto;
+  }
+  .u-card{
+    background:#FFFFFF;
+    border-radius:18px;
+    padding:38px 34px;
+    box-shadow:0 20px 40px -28px rgba(74,69,96,0.35);
+    border:1px solid var(--line);
+  }
+  .u-card h3{
+    font-size:17px;
+    margin-bottom:14px;
+    color:var(--lavender-deep);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .u-card h3::before{
+    content:"";
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--mint-deep);
+    flex-shrink:0;
+  }
+  .u-card p{
+    font-size:14.5px;
+    color:var(--ink-soft);
+  }
+  .u-message{
+    max-width:760px;
+    margin:56px auto 0;
+    text-align:center;
+    font-family:'Shippori Mincho', serif;
+    font-size:clamp(18px,2.4vw,23px);
+    line-height:2;
+    color:var(--ink);
+    padding:40px 30px;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .u-message b{
+    color:var(--lavender-deep);
+    font-weight:700;
+  }
+
+  /* ===== VALUE ===== */
+  .value{background:var(--base);}
+  .value-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:28px;
+  }
+  .v-card{
+    position:relative;
+    padding:38px 32px 34px;
+    border-radius:20px;
+    background:linear-gradient(155deg, #FFFFFF 0%, var(--lilac) 130%);
+    border:1px solid var(--line);
+    overflow:hidden;
+  }
+  .v-card::after{
+    content:"";
+    position:absolute;
+    width:140px;height:140px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(167,139,196,0.25), transparent 70%);
+    top:-50px;right:-50px;
+  }
+  .v-num{
+    font-family:'Cormorant Garamond', serif;
+    font-size:42px;
+    color:var(--lavender);
+    margin-bottom:10px;
+    display:block;
+  }
+  .v-card h3{
+    font-size:18px;
+    margin-bottom:14px;
+    position:relative;
+    z-index:1;
+  }
+  .v-card p{
+    font-size:14px;
+    color:var(--ink-soft);
+    position:relative;
+    z-index:1;
+  }
+
+  /* ===== FLOW ===== */
+  .flow{
+    background:var(--ink);
+    color:#F3F0FA;
+  }
+  .flow .section-title, .flow .section-tag{color:#F3F0FA;}
+  .flow .section-tag{color:var(--mint);}
+  .flow-sub{color:#C9BFE0;}
+  .timeline{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:26px;
+    max-width:960px;
+    margin:0 auto;
+    position:relative;
+  }
+  .t-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;
+    padding:34px 26px;
+    position:relative;
+  }
+  .t-day{
+    font-family:'Cormorant Garamond', serif;
+    font-size:15px;
+    letter-spacing:0.2em;
+    color:var(--mint);
+    margin-bottom:12px;
+    display:block;
+  }
+  .t-card h3{
+    font-size:17px;
+    margin-bottom:12px;
+    color:#FFFFFF;
+  }
+  .t-card p{
+    font-size:13.5px;
+    color:#CFC8E4;
+  }
+  .flow-foot{
+    text-align:center;
+    margin-top:50px;
+    font-size:13px;
+    color:#B7ADD6;
+    letter-spacing:0.05em;
+  }
+
+  /* ===== CLOSING ===== */
+  .closing{
+    background:
+      radial-gradient(circle at 30% 20%, rgba(169,214,198,0.35), transparent 55%),
+      radial-gradient(circle at 75% 80%, rgba(167,139,196,0.4), transparent 55%),
+      linear-gradient(150deg,#2A2547,#221F35);
+    color:#FFFFFF;
+    text-align:center;
+    padding:130px 24px;
+  }
+  .closing h2{
+    font-size:clamp(24px,3.6vw,38px);
+    margin-bottom:22px;
+    color:#FFFFFF;
+  }
+  .closing p{
+    color:#D9D3E8;
+    max-width:560px;
+    margin:0 auto 46px;
+    font-size:15px;
+  }
+  .cta-btn{
+    display:inline-block;
+    padding:18px 52px;
+    background:linear-gradient(120deg, var(--mint-deep), var(--lavender));
+    color:#1C1930;
+    font-weight:700;
+    border-radius:999px;
+    font-size:15px;
+    letter-spacing:0.08em;
+    box-shadow:0 20px 40px -18px rgba(167,139,196,0.6);
+    transition:transform .25s ease;
+  }
+  .cta-btn:hover{transform:translateY(-3px);}
+  .closing-note{
+    margin-top:36px;
+    font-size:12.5px;
+    color:#9E93C2;
+  }
+
+  footer{
+    background:#1C1930;
+    color:#8F86AC;
+    text-align:center;
+    padding:32px 20px;
+    font-size:12px;
+    letter-spacing:0.08em;
+  }
+
+  @media (max-width:820px){
+    .understand-grid{grid-template-columns:1fr;}
+    .value-grid{grid-template-columns:1fr;}
+    .timeline{grid-template-columns:1fr;}
+    section{padding:80px 0;}
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="badge eng">Proposal for NEXT PARTNER</span>
+      <h1>
+        肌がひらく、その一瞬を、<br>最初の3秒でデザインする。
+        <span>美容系脱毛器LP ファーストビュー制作のご提案</span>
+      </h1>
+      <p class="lead">
+        はじめまして、Kairosです。今回、貴社が募集されている美容系脱毛器LPの
+        ファーストビュー制作案件を拝見し、ぜひご一緒させていただきたく
+        ご提案いたします。
+      </p>
+      <div class="hero-note">
+        <span class="dot"></span>
+        Web制作・システム開発チーム Kairos
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== UNDERSTANDING ===== -->
+  <section class="understand">
+    <div class="wrap">
+      <span class="section-tag eng">Understanding</span>
+      <h2 class="section-title">ご依頼内容、しっかりと拝見しました</h2>
+      <p class="section-sub">
+        「初心者OK」でありながら、実際は継続を見据えたパートナー選定の場。
+        FV1枚の先にある、LP全体・そしてサロン様の売上そのものを見据えたご依頼だと理解しています。
+      </p>
+
+      <div class="understand-grid">
+        <div class="u-card">
+          <h3>ターゲットは20〜30代女性</h3>
+          <p>「試してみたい」「もっと知りたい」という気持ちを、最初の1画面でどう生み出すか。清潔感と洗練さの両立が求められています。</p>
+        </div>
+        <div class="u-card">
+          <h3>3日という短納期</h3>
+          <p>スピードだけでなく、実際の広告配信・LP制作にそのまま使える精度が必要。仮の提出物ではなく“本番品質”のFVが求められています。</p>
+        </div>
+        <div class="u-card">
+          <h3>継続を前提とした信頼構築</h3>
+          <p>今回はあくまで最初の一歩。ここでの制作品質とコミュニケーションが、LP全体・SP版・別案件へと繋がっていく重要な起点です。</p>
+        </div>
+        <div class="u-card">
+          <h3>美容・脱毛器という商材理解</h3>
+          <p>光・肌・透明感といった商材固有の世界観を、テンプレートではなく“この商品ならでは”のビジュアルとして表現する必要があります。</p>
+        </div>
+      </div>
+
+      <p class="u-message">
+        今回のご依頼は、単なる「FVデザイン1点」ではなく、<br>
+        <b>これから続くLP制作・サロン様のブランド作り</b>の、最初の設計図だと捉えています。<br>
+        だからこそKairosは、価格や工数以上に「伝わるデザイン」にこだわります。
+      </p>
+    </div>
+  </section>
+
+  <!-- wave -->
+  <svg class="divider" viewBox="0 0 1440 90" preserveAspectRatio="none" style="background:var(--base-deep);">
+    <path d="M0,40 C360,100 1080,-10 1440,50 L1440,90 L0,90 Z" fill="var(--base)"></path>
+  </svg>
+
+  <!-- ===== VALUE ===== -->
+  <section class="value">
+    <div class="wrap">
+      <span class="section-tag eng">What We Offer</span>
+      <h2 class="section-title">Kairosがご提供できる価値</h2>
+      <p class="section-sub">
+        美容・女性向け商材のデザイン設計から、継続を見据えた制作体制まで。
+        FVの先にあるLP全体の完成イメージを持ってお手伝いします。
+      </p>
+
+      <div class="value-grid">
+        <div class="v-card">
+          <span class="v-num eng">01</span>
+          <h3>伝わる設計力</h3>
+          <p>20〜30代女性の購買心理に沿ったレイアウト・訴求順序を設計。「気になる」から「試したい」への導線をFVの中に組み込みます。</p>
+        </div>
+        <div class="v-card">
+          <span class="v-num eng">02</span>
+          <h3>短納期でも落とさない精度</h3>
+          <p>3日納期の中でも、ラフ提示→制作→調整のステップを踏み、行き当たりばったりにならない品質管理を行います。</p>
+        </div>
+        <div class="v-card">
+          <span class="v-num eng">03</span>
+          <h3>継続前提の設計思想</h3>
+          <p>FV単体で完結させず、後続のセクション・SP版・別案件へ展開しやすい配色・フォント・素材ルールを最初から設計します。</p>
+        </div>
+        <div class="v-card">
+          <span class="v-num eng">04</span>
+          <h3>伴走型のコミュニケーション</h3>
+          <p>Figma / Photoshop / Canva、いずれの環境にも対応。制作意図の共有と、細やかな修正対応で認識のズレを最小限にします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FLOW ===== -->
+  <section class="flow">
+    <div class="wrap">
+      <span class="section-tag eng">Process</span>
+      <h2 class="section-title">進め方・3日間のスケジュール</h2>
+      <p class="section-sub flow-sub">
+        ご依頼から3日以内での納品を前提に、無駄のないシンプルな進行フローをご提案します。
+      </p>
+
+      <div class="timeline">
+        <div class="t-card">
+          <span class="t-day eng">DAY 01</span>
+          <h3>ヒアリング / ラフ設計</h3>
+          <p>商品の特徴・訴求ポイント・ターゲット心理を整理し、構成ラフを2〜3案ご提示します。</p>
+        </div>
+        <div class="t-card">
+          <span class="t-day eng">DAY 02</span>
+          <h3>ビジュアルデザイン制作</h3>
+          <p>ご確認いただいた方向性をもとに、配色・フォント・素材を活用したFVデザインを制作します。</p>
+        </div>
+        <div class="t-card">
+          <span class="t-day eng">DAY 03</span>
+          <h3>調整 / 最終納品</h3>
+          <p>フィードバックを反映し、実制作にそのまま使えるデータ形式で納品いたします。</p>
+        </div>
+      </div>
+
+      <p class="flow-foot">※ お打ち合わせ内容により、進行スケジュールは柔軟に調整いたします</p>
+    </div>
+  </section>
+
+  <!-- ===== CLOSING ===== -->
+  <section class="closing">
+    <span class="section-tag eng" style="color:var(--mint);">Next Step</span>
+    <h2>まずは、この1枚のFVから。</h2>
+    <p>
+      信頼できるパートナーシップは、小さな一歩から築かれると考えています。
+      今回のFV制作を通じて、貴社のLPプロジェクトに長くご一緒できれば幸いです。
+    </p>
+    <a href="#" class="cta-btn">Kairosに相談してみる</a>
+    <p class="closing-note">ご応募フォーマットに沿って、メッセージにてご連絡いたします。</p>
+  </section>
+
+  <footer>
+    Kairos — Web制作・システム開発チーム ／ NEXT PARTNER様 ご提案資料
+  </footer>
+
+</body>
+</html>
